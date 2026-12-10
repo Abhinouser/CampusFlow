@@ -1,0 +1,17 @@
+{% load static %}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}CampusFlow{% endblock %} · CampusFlow</title><link rel="stylesheet" href="{% static 'css/app.css' %}"><link rel="stylesheet" href="{% static 'css/attendance.css' %}"><link rel="stylesheet" href="{% static 'css/grades.css' %}"><link rel="stylesheet" href="{% static 'css/school.css' %}"><link rel="stylesheet" href="{% static 'css/dark-mode.css' %}"></head><body>
+<aside class="sidebar">
+<a href="{% url 'dashboard' %}" class="brand"><span class="brand-mark">c<span>·</span></span><span>campus<span class="brand-light">flow</span><small>SCHOOL MANAGEMENT</small></span></a>
+<div class="nav-label">SCHOOL WORKSPACE</div>
+<nav>
+<a class="nav-item {% if request.resolver_match.url_name == 'dashboard' %}selected{% endif %}" href="{% url 'dashboard' %}"><span>◫</span> Dashboard</a>
+<a class="nav-item" href="{% url 'student_list' %}"><span>♧</span> Students</a>
+<a class="nav-item" href="{% url 'class_list' %}"><span>▦</span> Classes</a>
+<a class="nav-item" href="{% url 'subject_list' %}"><span>▤</span> Subjects</a>
+<a class="nav-item" href="{% url 'attendance' %}"><span>✓</span> Attendance</a>
+<a class="nav-item" href="{% url 'monthly_attendance' %}"><span>◷</span> Monthly attendance</a>
+<a class="nav-item" href="{% url 'grades' %}"><span>★</span> Marks & results</a>
+<a class="nav-item" href="{% url 'fees' %}"><span>₹</span> Fee management</a>
+<a class="nav-item" href="{% url 'reports' %}"><span>▧</span> Reports</a>
+</nav><div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✳</span><strong>Teacher account</strong><p>Update your profile or change your password.</p><a href="{% url 'teacher_profile' %}">Manage profile ↗</a></div><div class="profile"><div class="profile-avatar">{{ request.user.first_name|first|default:request.user.username|first|upper }}</div><div><strong>{{ request.user.get_full_name|default:request.user.username }}</strong><small>Teacher</small></div><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="logout-button" title="Sign out" aria-label="Sign out">↪</button></form></div></div></aside>
+<main class="main"><header class="topbar"><div class="crumb">School <span>/</span> {% block breadcrumb %}Dashboard{% endblock %}</div><div class="top-actions"><span class="local-pill">● Teacher workspace</span><span class="today">{% now "D, M j" %}</span></div></header><div class="content">{% if messages %}<div class="messages">{% for message in messages %}<div class="message">{{ message }} <button onclick="this.parentElement.remove()" aria-label="Dismiss">×</button></div>{% endfor %}</div>{% endif %}{% block content %}{% endblock %}</div><footer class="footer">CampusFlow <span>·</span> A calmer way to support every student.</footer></main></body></html>

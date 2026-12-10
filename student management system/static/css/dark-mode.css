@@ -1,0 +1,155 @@
+
+/* CAMPUSFLOW - DARK BLUE THEME */
+
+:root {
+    --ink: #e5edff;
+    --muted: #94a8c7;
+    --line: #263b5b;
+    --purple: #3985f6;
+    --bg: #0b1426;
+}
+
+body {
+    background: #0b1426 !important;
+    color: #e5edff !important;
+}
+
+.sidebar,
+.topbar,
+.stat-card,
+.panel,
+.detail-main,
+.detail-aside,
+.form-panel,
+.school-table-panel,
+.grade-form-panel,
+.grade-list-panel {
+    background: #111f35 !important;
+    color: #e5edff !important;
+    border-color: #263b5b !important;
+}
+
+.brand {
+    color: #ffffff !important;
+}
+
+.nav-item {
+    color: #a9bad5 !important;
+}
+
+.nav-item.selected {
+    background: #1b3760 !important;
+    color: #66a5ff !important;
+}
+
+.nav-item:hover {
+    background: #1b2e4b !important;
+    color: #ffffff !important;
+}
+
+.help-card {
+    background: #172945 !important;
+    border-color: #263b5b !important;
+}
+
+.topbar {
+    border-color: #263b5b !important;
+}
+
+.content {
+    background: #0b1426;
+}
+
+.stat-number,
+.stat-label,
+.panel-heading h2,
+.welcome-row h1,
+.page-heading h1,
+.profile strong,
+td,
+th {
+    color: #e5edff !important;
+}
+
+.lede,
+.stat-note,
+.stat-trend,
+td small {
+    color: #94a8c7 !important;
+}
+
+.button.primary,
+.search-box button {
+    background: #2878e8 !important;
+    color: white !important;
+}
+
+.button.secondary {
+    background: #1a2c47 !important;
+    color: #dce9ff !important;
+    border-color: #344b6c !important;
+}
+
+input,
+select,
+textarea,
+.search-box {
+    background: #172945 !important;
+    color: #ffffff !important;
+    border-color: #344b6c !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #8499b9 !important;
+}
+
+table th {
+    background: #172945 !important;
+}
+
+table td,
+table th {
+    border-color: #263b5b !important;
+}
+
+.bar-track,
+.pulse-track {
+    background: #263b5b !important;
+}
+
+.attendance-summary,
+.attendance-date-card,
+.attendance-count-card,
+.grade-summary-card {
+    background: #14243d !important;
+    border-color: #263b5b !important;
+}
+
+.footer {
+    color: #7186a7 !important;
+}
+
+a {
+    transition: 0.2s;
+}
+
+/* FIX: CampusFlow Background Image */
+
+body {
+    background-color: #07152f !important;
+    background-image: url("../images/campus-bg.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.main,
+.content {
+    background-image:
+    linear-gradient(
+        rgba(5, 16, 43, 0.15),
+        rgba(5, 16, 43, 0.15)
+    ),!important;
+}

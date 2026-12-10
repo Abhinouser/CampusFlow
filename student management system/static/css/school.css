@@ -1,0 +1,64 @@
+/* Shared styles for the small teacher-facing CampusFlow modules. */
+.school-split,.fee-forms{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);gap:22px;align-items:start}
+.school-table-panel{min-width:0;overflow:hidden}
+.simple-form{padding:24px;max-width:720px}
+.simple-form .field{margin:0 0 16px}
+.simple-form input,.simple-form select,.simple-form textarea,.field input,.field select,.field textarea{width:100%;box-sizing:border-box;border:1px solid #dedee8;border-radius:10px;padding:11px 12px;background:#fff;color:#25243a;font:inherit}
+.simple-form input:focus,.simple-form select:focus,.simple-form textarea:focus,.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #d9d2ff;border-color:#7162d9}
+.school-table-panel table{width:100%;border-collapse:collapse;white-space:nowrap}
+.school-table-panel th,.school-table-panel td{padding:13px 15px;border-bottom:1px solid #eeedf3;text-align:left;font-size:13px}
+.school-table-panel th{font-size:10px;letter-spacing:.08em;color:#77758b;background:#faf9fc}
+.school-table-panel td{color:#39384c}
+.table-wrap{width:100%;overflow-x:auto}
+.action-cell{display:flex;gap:12px;align-items:center}
+.action-cell a,.delete-link-inline{color:#6556c8;text-decoration:none;font-weight:600;font-size:12px}
+.action-cell .delete-link-inline,.delete-link-inline{color:#c34c58}
+.class-count{display:inline-flex;min-width:28px;justify-content:center;padding:4px 8px;border-radius:20px;background:#f0edff;color:#6556c8;font-weight:700}
+.fee-forms{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:22px}
+.fee-forms form{padding:22px}
+.report-filters,.attendance-filters{display:flex;gap:14px;align-items:end;flex-wrap:wrap;padding:18px;margin-bottom:20px}
+.report-filters .field,.attendance-filters .field{min-width:150px;flex:1;margin:0}
+.report-export-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.report-note{padding:0 18px 16px;color:#77758b;font-size:12px}
+.payment-history{margin-top:20px}
+.fee-pending{font-weight:700;color:#c34c58!important}
+.class-count{font-variant-numeric:tabular-nums}
+.auth-body{min-height:100vh;background:#f6f5fb}
+.auth-shell{width:min(460px,calc(100% - 32px));margin:7vh auto}
+.auth-brand{display:flex;margin:0 auto 24px;width:max-content}
+.auth-card{padding:30px}
+.auth-form .field{margin:15px 0}
+.auth-form input{width:100%;box-sizing:border-box;padding:12px;border:1px solid #dedee8;border-radius:9px}
+.auth-foot{text-align:center;color:#858397;font-size:12px;margin-top:20px}
+.auth-switch{margin-top:18px;font-size:13px;color:#77758b}
+.auth-lede{color:#77758b;line-height:1.5}
+.activity-list{display:grid;gap:12px}
+.activity-row{display:flex;gap:12px;align-items:flex-start}
+.activity-empty{color:#858397;font-size:13px}
+@media(max-width:900px){.school-split,.fee-forms{grid-template-columns:1fr}}
+@media(max-width:650px){.simple-form{padding:16px}.report-filters,.attendance-filters{display:grid;grid-template-columns:1fr}.report-filters .field,.attendance-filters .field{min-width:0}.auth-card{padding:20px}}
+
+/* CampusFlow Background Image */
+
+body {
+    background:
+        linear-gradient(
+            rgba(5, 16, 43, 0.72),
+            rgba(5, 16, 43, 0.82)
+        ),
+        url("../images/campus-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.main {
+    background: transparent !important;
+}
+
+.content {
+    background: transparent !important;
+    min-height: calc(100vh - 150px);
+}
